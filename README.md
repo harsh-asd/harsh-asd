@@ -13,9 +13,15 @@
 - **[5G Network Channel Allocation Simulation](https://github.com/harsh-asd/5g-network-channel-allocation-c)** — Discrete-time non-preemptive FIFO priority channel allocator in standard C using linked-list queues across Emergency, Voice/Video, and Data/IoT traffic classes.
   C · Data Structures · Priority Queues
 
+- **[LeakOps (DATATHON)](https://github.com/harsh-asd/DATATHON)** — Retail operations anomaly detection console combining React, Express, FastAPI, RandomForest, and SHAP attribution.
+  React 18 · Express · FastAPI · scikit-learn · SHAP · [Live Demo](https://datathon-dusky-five.vercel.app)
+
+- **[ScholarCore-INDIA](https://github.com/harsh-asd/ScholarCore-INDIA)** — AI-enabled MoTA scholarship and fellowship portal for SIH 2026 (PS 26239) with OCR/NLP document scrutiny and configurable rule engines.
+  React 19 · FastAPI · SQLite / PostgreSQL · Tesseract · spaCy · [Live Demo](https://scholarcore-navy.vercel.app)
+
 ## Stack
 
-`C` · `C++` · `JavaScript` · `Python` · `Dart` · `React` · `Flutter` · `Node.js` · `Express` · `PostgreSQL` · `SQLite` · `Prisma`
+`C` · `C++` · `JavaScript` · `Python` · `Dart` · `React` · `Flutter` · `Node.js` · `Express` · `FastAPI` · `Tailwind CSS` · `PostgreSQL` · `SQLite` · `Prisma`
 
 ## Links
 
