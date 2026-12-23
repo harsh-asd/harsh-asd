@@ -19,6 +19,10 @@
 - **[ScholarCore-INDIA](https://github.com/harsh-asd/ScholarCore-INDIA)** — AI-enabled MoTA scholarship and fellowship portal for SIH 2026 (PS 26239) with OCR/NLP document scrutiny and configurable rule engines.
   React 19 · FastAPI · SQLite / PostgreSQL · Tesseract · spaCy · [Live Demo](https://scholarcore-navy.vercel.app)
 
+## Hackathons & Certificates
+
+- **DATATHON (Oct 2026)** — Data Science Club & IIEC, VIT-AP University · Certificate of Participation (LeakOps) · [Certificate](./certificates/datathon-2026-certificate-redacted.png)
+
 ## Stack
 
 `C` · `C++` · `JavaScript` · `Python` · `Dart` · `React` · `Flutter` · `Node.js` · `Express` · `FastAPI` · `Tailwind CSS` · `PostgreSQL` · `SQLite` · `Prisma`
