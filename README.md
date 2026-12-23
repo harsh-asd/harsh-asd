@@ -20,4 +20,4 @@
 ## Links
 
 - GitHub: https://github.com/harsh-asd
-- LinkedIn: https://www.linkedin.com/in/harsh-singh-749022372
+- LinkedIn: https://www.linkedin.com/in/harsh-singh-asd
